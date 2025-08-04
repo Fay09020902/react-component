@@ -1,0 +1,36 @@
+.tabContainer {
+    width: 100px;
+    height: 25px;
+    display: flex;
+    flex-direction: row;
+    border: 0.5px solid grey;
+    padding: 3px;
+    cursor: pointer;
+  }
+  
+  .hover {
+    animation: slide-in 0.9s infinite ease-in-out;
+  }
+  
+  @keyframes shake-rotate {
+    25% {
+      transform: rotate(-15deg);
+    }
+    50% {
+      transform: rotate(15deg);
+    }
+    75% {
+      transform: rotate(-15deg);
+    }
+  }
+
+  @keyframes slide-in {
+    from {
+      transform: translateX(0%);
+    }
+  
+    to {
+      transform: translateX(100%);
+    }
+  }
+  
